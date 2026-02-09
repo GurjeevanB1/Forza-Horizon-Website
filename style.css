@@ -38,11 +38,5 @@ ul li a:hover:not(.active) {
 
 ul li a.active {
   background-color: #0b7adb;
-}
+}       
 
-body {
-  background-image: url();
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-}
