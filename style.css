@@ -12,7 +12,7 @@ ul {
   margin: 0;
   padding: 0;
   overflow: hidden;
-  background-color: #333333;
+  background-color: #0e0e0e;
 }
 
 ul li {
@@ -37,5 +37,12 @@ ul li a:hover:not(.active) {
 }
 
 ul li a.active {
-  background-color: #04AA6D;
+  background-color: #0b7adb;
+}
+
+body {
+  background-image: url();
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
