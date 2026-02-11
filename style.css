@@ -43,7 +43,7 @@ ul li a.active {
 
 h1 {
   text-align: center;
-  color: rgb(255, 136, 0);
+  color: rgb(0, 229, 255);
   font-size: 80px;
 }
 
@@ -78,3 +78,9 @@ h6 {
   font-size: 80px;
 }
 
+.intro p {
+font-size: 25px;
+color: rgb(0, 252, 118);
+line-height: 1.8;
+margin: 30px;
+}
