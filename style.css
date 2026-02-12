@@ -43,44 +43,33 @@ ul li a.active {
 
 h1 {
   text-align: center;
-  color: rgb(0, 229, 255);
+  color: rgb(54, 92, 243);
   font-size: 80px;
-}
 
-h2 {
-  text-align: center;
-  color: rgb(255, 136, 0);
-  font-size: 80px;
 }
 
 
-h3  {
-  text-align: center;
-  color: rgb(255, 136, 0);
-  font-size: 80px;
-}
 
-h4 {
-  text-align: center;
-  color: rgb(255, 136, 0);
-  font-size: 80px;
-}
-
-h5 {
-  text-align: center;
-  color: rgb(255, 136, 0);
-  font-size: 80px;
-}
-
-h6 {
-  text-align: center;
-  color: rgb(255, 136, 0);
-  font-size: 80px;
-}
-
-.intro p {
+.intro {
 font-size: 25px;
-color: rgb(0, 252, 118);
+color: white;
 line-height: 1.8;
-margin: 30px;
+margin: 0 auto;
+max-width: 1200px;
+text-align: center;
+border: 10px solid rgb(255, 255, 255);
+border-radius: 15px;
+background-color: #443c3c95;
+padding: 30px;
+margin-top: 120px;
+}
+
+.title {
+  border-bottom: 5px solid white;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.intro:hover {
+  transform: scale(1.02);
 }
